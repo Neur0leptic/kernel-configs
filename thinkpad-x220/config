@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86 7.3.6-gentoo Kernel Configuration
+# Linux/x86 7.3.7-gentoo Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="clang version 23.1.6+libcxx"
 CONFIG_GCC_VERSION=0
@@ -1229,12 +1229,13 @@ CONFIG_BT_LE_L2CAP_ECRED=y
 #
 CONFIG_BT_INTEL=y
 CONFIG_BT_BCM=y
+CONFIG_BT_RTL=y
 CONFIG_BT_HCIBTUSB=y
 CONFIG_BT_HCIBTUSB_AUTOSUSPEND=y
 CONFIG_BT_HCIBTUSB_POLL_SYNC=y
 CONFIG_BT_HCIBTUSB_BCM=y
 # CONFIG_BT_HCIBTUSB_MTK is not set
-# CONFIG_BT_HCIBTUSB_RTL is not set
+CONFIG_BT_HCIBTUSB_RTL=y
 # CONFIG_BT_HCIUART is not set
 # CONFIG_BT_HCIBCM203X is not set
 # CONFIG_BT_HCIBCM4377 is not set
@@ -1378,7 +1379,7 @@ CONFIG_PREVENT_FIRMWARE_BUILD=y
 # Firmware loader
 #
 CONFIG_FW_LOADER=y
-CONFIG_EXTRA_FIRMWARE="iwlwifi-6000-4.ucode regulatory.db regulatory.db.p7s intel-ucode/06-2a-07"
+CONFIG_EXTRA_FIRMWARE="iwlwifi-6000-4.ucode regulatory.db regulatory.db.p7s intel-ucode/06-2a-07 rtl_bt/rtl8761bu_fw.bin rtl_bt/rtl8761bu_config.bin"
 CONFIG_EXTRA_FIRMWARE_DIR="/lib/firmware"
 # CONFIG_FW_LOADER_USER_HELPER is not set
 # CONFIG_FW_LOADER_COMPRESS is not set
